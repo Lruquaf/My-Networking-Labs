@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1545" height="972" viewBox="0 0 1544.6 972.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>CCNA Mega Lab · iki ofis, yedekli core ve çift ISP</title>
+<rect x="0" y="0" width="1544.6" height="972.1" fill="#f5f8fd"/>
+<text text-anchor="middle" x="772.3" y="40.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="21.00" fill="#193452">CCNA Mega Lab · iki ofis, yedekli core ve çift ISP</text>
+<g class="edge"><title>R1 ↔ ISP A</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M845.8,129.3 L1362.0,97.8"/></g>
+<g class="edge"><title>R1 ↔ ISP B</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M845.8,129.3 L1362.0,195.8"/></g>
+<g class="edge"><title>ISP A ↔ ISP B</title><path fill="none" stroke="#9aa5b1" stroke-width="1.3" stroke-dasharray="4,4" d="M1362.0,97.8 L1362.0,195.8"/></g>
+<g class="edge"><title>R1 ↔ CSW1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M845.8,129.3 L635.8,262.3"/></g>
+<g class="edge"><title>R1 ↔ CSW2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M845.8,129.3 L1055.8,262.3"/></g>
+<g class="edge"><title>CSW1 ↔ CSW2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M635.8,262.3 L1055.8,262.3"/></g>
+<g class="edge"><title>DSW-A1 ↔ CSW1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M355.8,447.8 L635.8,262.3"/></g>
+<g class="edge"><title>DSW-A1 ↔ CSW2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M355.8,447.8 L1055.8,262.3"/></g>
+<g class="edge"><title>DSW-A2 ↔ CSW1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M662.0,447.8 L635.8,262.3"/></g>
+<g class="edge"><title>DSW-A2 ↔ CSW2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M662.0,447.8 L1055.8,262.3"/></g>
+<g class="edge"><title>DSW-B1 ↔ CSW1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M1038.3,447.8 L635.8,262.3"/></g>
+<g class="edge"><title>DSW-B1 ↔ CSW2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M1038.3,447.8 L1055.8,262.3"/></g>
+<g class="edge"><title>DSW-B2 ↔ CSW1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M1344.5,447.8 L635.8,262.3"/></g>
+<g class="edge"><title>DSW-B2 ↔ CSW2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M1344.5,447.8 L1055.8,262.3"/></g>
+<g class="edge"><title>DSW-A1 ↔ DSW-A2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M355.8,447.8 L662.0,447.8"/></g>
+<g class="edge"><title>DSW-B1 ↔ DSW-B2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M1038.3,447.8 L1344.5,447.8"/></g>
+<g class="edge"><title>ASW-A1 ↔ DSW-A1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M303.3,615.8 L355.8,447.8"/></g>
+<g class="edge"><title>ASW-A1 ↔ DSW-A2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M303.3,615.8 L662.0,447.8"/></g>
+<g class="edge"><title>ASW-A2 ↔ DSW-A1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M495.8,615.8 L355.8,447.8"/></g>
+<g class="edge"><title>ASW-A2 ↔ DSW-A2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M495.8,615.8 L662.0,447.8"/></g>
+<g class="edge"><title>ASW-A3 ↔ DSW-A1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M688.3,615.8 L355.8,447.8"/></g>
+<g class="edge"><title>ASW-A3 ↔ DSW-A2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M688.3,615.8 L662.0,447.8"/></g>
+<g class="edge"><title>ASW-B1 ↔ DSW-B1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M1055.8,615.8 L1038.3,447.8"/></g>
+<g class="edge"><title>ASW-B1 ↔ DSW-B2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M1055.8,615.8 L1344.5,447.8"/></g>
+<g class="edge"><title>ASW-B2 ↔ DSW-B1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M1248.3,615.8 L1038.3,447.8"/></g>
+<g class="edge"><title>ASW-B2 ↔ DSW-B2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M1248.3,615.8 L1344.5,447.8"/></g>
+<g class="edge"><title>ASW-B3 ↔ DSW-B1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M1440.8,615.8 L1038.3,447.8"/></g>
+<g class="edge"><title>ASW-B3 ↔ DSW-B2</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M1440.8,615.8 L1344.5,447.8"/></g>
+<g class="edge"><title>WLC1 ↔ ASW-A1</title><path fill="none" stroke="#c47b97" stroke-width="1.8" d="M110.8,615.8 L303.3,615.8"/></g>
+<g class="edge"><title>LWAP1 ↔ ASW-A1</title><path fill="none" stroke="#8098b8" stroke-width="1.8" d="M303.3,768.0 L303.3,615.8"/></g>
+<g class="edge"><title>Phone1 ↔ ASW-A2</title><path fill="none" stroke="#8098b8" stroke-width="1.8" d="M495.8,768.0 L495.8,615.8"/></g>
+<g class="edge"><title>Phone2 ↔ ASW-A3</title><path fill="none" stroke="#8098b8" stroke-width="1.8" d="M688.3,768.0 L688.3,615.8"/></g>
+<g class="edge"><title>LWAP2 ↔ ASW-B1</title><path fill="none" stroke="#8098b8" stroke-width="1.8" d="M1055.8,768.0 L1055.8,615.8"/></g>
+<g class="edge"><title>Phone3 ↔ ASW-B2</title><path fill="none" stroke="#8098b8" stroke-width="1.8" d="M1248.3,768.0 L1248.3,615.8"/></g>
+<g class="edge"><title>SRV1 ↔ ASW-B3</title><path fill="none" stroke="#8098b8" stroke-width="1.8" d="M1440.8,776.8 L1440.8,615.8"/></g>
+<g class="edge"><title>PC1 ↔ Phone1</title><path fill="none" stroke="#8098b8" stroke-width="1.8" d="M495.8,920.3 L495.8,768.0"/></g>
+<g class="edge"><title>PC2 ↔ Phone2</title><path fill="none" stroke="#8098b8" stroke-width="1.8" d="M688.3,920.3 L688.3,768.0"/></g>
+<g class="edge"><title>PC3 ↔ Phone3</title><path fill="none" stroke="#8098b8" stroke-width="1.8" d="M1248.3,920.3 L1248.3,768.0"/></g>
+<g class="edge"><title>Laptop1 ↔ LWAP1</title><path fill="none" stroke="#8098b8" stroke-width="1.4" stroke-dasharray="2,4" d="M303.3,920.3 L303.3,768.0"/></g>
+<g class="edge"><title>Laptop2 ↔ LWAP2</title><path fill="none" stroke="#8098b8" stroke-width="1.4" stroke-dasharray="2,4" d="M1055.8,920.3 L1055.8,768.0"/></g>
+<g class="edge-label"><rect x="1073.2" y="105.3" width="86.0" height="15.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="1116.2" y="117.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">G0/0/0 · DHCP</text></g>
+<g class="edge-label"><rect x="1049.2" y="156.6" width="134.0" height="15.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="1116.2" y="168.6" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">G0/1/0 · DHCP (yedek)</text></g>
+<g class="edge-label"><rect x="699.5" y="194.8" width="62.0" height="15.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="730.5" y="206.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">.33 ↔ .34</text></g>
+<g class="edge-label"><rect x="930.1" y="194.8" width="62.0" height="15.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="961.1" y="206.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">.37 ↔ .38</text></g>
+<g class="edge-label"><rect x="802.8" y="249.3" width="86.0" height="26.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="845.8" y="261.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">L3 Po1 (PAgP)</text><text text-anchor="middle" x="845.8" y="272.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">.41 ↔ .42</text></g>
+<g class="edge-label"><rect x="482.7" y="440.3" width="56.0" height="15.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="510.7" y="452.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">Po1 PAgP</text></g>
+<g class="edge-label"><rect x="1165.2" y="440.3" width="56.0" height="15.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="1193.2" y="452.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">Po1 LACP</text></g>
+<g class="edge-label"><rect x="194.0" y="608.3" width="68.0" height="15.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="228.0" y="620.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">F0/2 trunk</text></g>
+<g class="node"><title>ISP A</title><rect x="1304.5" y="74.8" width="115.0" height="46.0" rx="6" fill="#f1f1f1" stroke="#9aa5b1" stroke-width="1.3"/>
+<text text-anchor="middle" x="1362.0" y="95.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#37414d">ISP A</text>
+<text text-anchor="middle" x="1362.0" y="108.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#37414d">2001:db8:a::1</text>
+</g>
+<g class="node"><title>ISP B</title><rect x="1304.5" y="172.8" width="115.0" height="46.0" rx="6" fill="#f1f1f1" stroke="#9aa5b1" stroke-width="1.3"/>
+<text text-anchor="middle" x="1362.0" y="193.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#37414d">ISP B</text>
+<text text-anchor="middle" x="1362.0" y="206.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#37414d">2001:db8:b::1</text>
+</g>
+<g class="node"><title>R1</title><rect x="763.8" y="93.3" width="164.0" height="72.0" rx="6" fill="#2458b6" stroke="#2458b6" stroke-width="1.3"/>
+<text text-anchor="middle" x="845.8" y="114.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">R1</text>
+<text text-anchor="middle" x="845.8" y="127.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">2911 · OSPF ASBR</text>
+<text text-anchor="middle" x="845.8" y="140.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">Lo0 10.0.0.76</text>
+<text text-anchor="middle" x="845.8" y="153.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">DHCP · NTP · NAT/PAT</text>
+</g>
+<g class="node"><title>CSW1</title><rect x="578.3" y="239.3" width="115.0" height="46.0" rx="6" fill="#3b4f86" stroke="#3b4f86" stroke-width="1.3"/>
+<text text-anchor="middle" x="635.8" y="260.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">CSW1</text>
+<text text-anchor="middle" x="635.8" y="273.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">Lo0 10.0.0.77</text>
+</g>
+<g class="node"><title>CSW2</title><rect x="998.3" y="239.3" width="115.0" height="46.0" rx="6" fill="#3b4f86" stroke="#3b4f86" stroke-width="1.3"/>
+<text text-anchor="middle" x="1055.8" y="260.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">CSW2</text>
+<text text-anchor="middle" x="1055.8" y="273.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">Lo0 10.0.0.78</text>
+</g>
+<g class="node"><title>DSW-A1</title><rect x="273.8" y="418.3" width="164.0" height="59.0" rx="6" fill="#3b4f86" stroke="#3b4f86" stroke-width="1.3"/>
+<text text-anchor="middle" x="355.8" y="439.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">DSW-A1</text>
+<text text-anchor="middle" x="355.8" y="452.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">Lo0 .79 · VTP server</text>
+<text text-anchor="middle" x="355.8" y="465.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">root/active: 10, 99</text>
+</g>
+<g class="node"><title>DSW-A2</title><rect x="583.5" y="418.3" width="157.0" height="59.0" rx="6" fill="#3b4f86" stroke="#3b4f86" stroke-width="1.3"/>
+<text text-anchor="middle" x="662.0" y="439.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">DSW-A2</text>
+<text text-anchor="middle" x="662.0" y="452.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">Lo0 .80</text>
+<text text-anchor="middle" x="662.0" y="465.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">root/active: 20, 40</text>
+</g>
+<g class="node"><title>DSW-B1</title><rect x="956.3" y="418.3" width="164.0" height="59.0" rx="6" fill="#3b4f86" stroke="#3b4f86" stroke-width="1.3"/>
+<text text-anchor="middle" x="1038.3" y="439.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">DSW-B1</text>
+<text text-anchor="middle" x="1038.3" y="452.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">Lo0 .81 · VTP server</text>
+<text text-anchor="middle" x="1038.3" y="465.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">root/active: 10, 99</text>
+</g>
+<g class="node"><title>DSW-B2</title><rect x="1266.0" y="418.3" width="157.0" height="59.0" rx="6" fill="#3b4f86" stroke="#3b4f86" stroke-width="1.3"/>
+<text text-anchor="middle" x="1344.5" y="439.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">DSW-B2</text>
+<text text-anchor="middle" x="1344.5" y="452.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">Lo0 .82</text>
+<text text-anchor="middle" x="1344.5" y="465.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">root/active: 20, 30</text>
+</g>
+<g class="node"><title>WLC1</title><rect x="28.8" y="586.3" width="164.0" height="59.0" rx="6" fill="#3b4f86" stroke="#3b4f86" stroke-width="1.3"/>
+<text text-anchor="middle" x="110.8" y="607.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">WLC1</text>
+<text text-anchor="middle" x="110.8" y="620.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">10.0.0.7</text>
+<text text-anchor="middle" x="110.8" y="633.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">WLAN Wi-Fi → VLAN 40</text>
+</g>
+<g class="node"><title>ASW-A1</title><rect x="263.3" y="592.8" width="80.0" height="46.0" rx="6" fill="#e8effb" stroke="#bccce0" stroke-width="1.3"/>
+<text text-anchor="middle" x="303.3" y="613.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">ASW-A1</text>
+<text text-anchor="middle" x="303.3" y="626.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">10.0.0.4</text>
+</g>
+<g class="node"><title>ASW-A2</title><rect x="455.8" y="592.8" width="80.0" height="46.0" rx="6" fill="#e8effb" stroke="#bccce0" stroke-width="1.3"/>
+<text text-anchor="middle" x="495.8" y="613.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">ASW-A2</text>
+<text text-anchor="middle" x="495.8" y="626.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">10.0.0.5</text>
+</g>
+<g class="node"><title>ASW-A3</title><rect x="648.3" y="592.8" width="80.0" height="46.0" rx="6" fill="#e8effb" stroke="#bccce0" stroke-width="1.3"/>
+<text text-anchor="middle" x="688.3" y="613.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">ASW-A3</text>
+<text text-anchor="middle" x="688.3" y="626.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">10.0.0.6</text>
+</g>
+<g class="node"><title>ASW-B1</title><rect x="1012.3" y="592.8" width="87.0" height="46.0" rx="6" fill="#e8effb" stroke="#bccce0" stroke-width="1.3"/>
+<text text-anchor="middle" x="1055.8" y="613.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">ASW-B1</text>
+<text text-anchor="middle" x="1055.8" y="626.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">10.0.0.20</text>
+</g>
+<g class="node"><title>ASW-B2</title><rect x="1204.8" y="592.8" width="87.0" height="46.0" rx="6" fill="#e8effb" stroke="#bccce0" stroke-width="1.3"/>
+<text text-anchor="middle" x="1248.3" y="613.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">ASW-B2</text>
+<text text-anchor="middle" x="1248.3" y="626.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">10.0.0.21</text>
+</g>
+<g class="node"><title>ASW-B3</title><rect x="1397.3" y="592.8" width="87.0" height="46.0" rx="6" fill="#e8effb" stroke="#bccce0" stroke-width="1.3"/>
+<text text-anchor="middle" x="1440.8" y="613.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">ASW-B3</text>
+<text text-anchor="middle" x="1440.8" y="626.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">10.0.0.22</text>
+</g>
+<g class="node"><title>LWAP1</title><rect x="265.3" y="745.0" width="76.0" height="46.0" rx="6" fill="#e8effb" stroke="#bccce0" stroke-width="1.3"/>
+<text text-anchor="middle" x="303.3" y="766.0" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">LWAP1</text>
+<text text-anchor="middle" x="303.3" y="779.0" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">VLAN 99</text>
+</g>
+<g class="node"><title>Phone1</title><rect x="457.8" y="745.0" width="76.0" height="46.0" rx="6" fill="#fff1cf" stroke="#c6a14a" stroke-width="1.3"/>
+<text text-anchor="middle" x="495.8" y="766.0" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#73551b">Phone1</text>
+<text text-anchor="middle" x="495.8" y="779.0" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#73551b">VLAN 20</text>
+</g>
+<g class="node"><title>Phone2</title><rect x="650.3" y="745.0" width="76.0" height="46.0" rx="6" fill="#fff1cf" stroke="#c6a14a" stroke-width="1.3"/>
+<text text-anchor="middle" x="688.3" y="766.0" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#73551b">Phone2</text>
+<text text-anchor="middle" x="688.3" y="779.0" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#73551b">VLAN 20</text>
+</g>
+<g class="node"><title>LWAP2</title><rect x="1017.8" y="745.0" width="76.0" height="46.0" rx="6" fill="#e8effb" stroke="#bccce0" stroke-width="1.3"/>
+<text text-anchor="middle" x="1055.8" y="766.0" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">LWAP2</text>
+<text text-anchor="middle" x="1055.8" y="779.0" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">VLAN 99</text>
+</g>
+<g class="node"><title>Phone3</title><rect x="1210.3" y="745.0" width="76.0" height="46.0" rx="6" fill="#fff1cf" stroke="#c6a14a" stroke-width="1.3"/>
+<text text-anchor="middle" x="1248.3" y="766.0" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#73551b">Phone3</text>
+<text text-anchor="middle" x="1248.3" y="779.0" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#73551b">VLAN 20</text>
+</g>
+<g class="node"><title>SRV1</title><rect x="1365.8" y="740.8" width="150.0" height="72.0" rx="6" fill="#fbe8e6" stroke="#c46c67" stroke-width="1.3"/>
+<text text-anchor="middle" x="1440.8" y="761.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#6e2a26">SRV1</text>
+<text text-anchor="middle" x="1440.8" y="774.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#6e2a26">VLAN 30</text>
+<text text-anchor="middle" x="1440.8" y="787.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#6e2a26">10.5.0.4</text>
+<text text-anchor="middle" x="1440.8" y="800.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#6e2a26">DNS · Syslog · FTP</text>
+</g>
+<g class="node"><title>Laptop1</title><rect x="265.3" y="897.3" width="76.0" height="46.0" rx="6" fill="#fde6ee" stroke="#c47b97" stroke-width="1.3"/>
+<text text-anchor="middle" x="303.3" y="918.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#7a2f4c">Laptop1</text>
+<text text-anchor="middle" x="303.3" y="931.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#7a2f4c">Wi-Fi</text>
+</g>
+<g class="node"><title>PC1</title><rect x="457.8" y="897.3" width="76.0" height="46.0" rx="6" fill="#e2f1ea" stroke="#57a682" stroke-width="1.3"/>
+<text text-anchor="middle" x="495.8" y="918.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#235441">PC1</text>
+<text text-anchor="middle" x="495.8" y="931.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#235441">VLAN 10</text>
+</g>
+<g class="node"><title>PC2</title><rect x="650.3" y="897.3" width="76.0" height="46.0" rx="6" fill="#e2f1ea" stroke="#57a682" stroke-width="1.3"/>
+<text text-anchor="middle" x="688.3" y="918.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#235441">PC2</text>
+<text text-anchor="middle" x="688.3" y="931.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#235441">VLAN 10</text>
+</g>
+<g class="node"><title>Laptop2</title><rect x="1017.8" y="897.3" width="76.0" height="46.0" rx="6" fill="#fde6ee" stroke="#c47b97" stroke-width="1.3"/>
+<text text-anchor="middle" x="1055.8" y="918.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#7a2f4c">Laptop2</text>
+<text text-anchor="middle" x="1055.8" y="931.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#7a2f4c">Wi-Fi</text>
+</g>
+<g class="node"><title>PC3</title><rect x="1210.3" y="897.3" width="76.0" height="46.0" rx="6" fill="#e2f1ea" stroke="#57a682" stroke-width="1.3"/>
+<text text-anchor="middle" x="1248.3" y="918.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#235441">PC3</text>
+<text text-anchor="middle" x="1248.3" y="931.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#235441">VLAN 10</text>
+</g>
+</svg>

@@ -177,4 +177,4 @@ PC adresleri lab dosyasında tanımlı olsa da router'ın yeni IPv6 çalışma a
 - [Cisco — IPv6 adresleme, link-local ve Neighbor Discovery](https://www.cisco.com/c/en/us/td/docs/routers/connectedgrid/cgr1000/1_0/software/configuration/guide/unicast/Unicast_Book/l3_ipv6_cgr1000.html)
 - [RFC 3849 — IPv6 dokümantasyon prefix'i](https://www.rfc-editor.org/rfc/rfc3849.html)
 
-[Önceki lab](day-29-hsrp-configuration.md) · [Lab kataloğuna dön](../../README.md)
+[Önceki lab](day-29-hsrp-configuration.md) · [Lab kataloğu](../../README.md) · [Sonraki lab: IPv6 — Part 2](day-32-ipv6-configuration-part-2.md)

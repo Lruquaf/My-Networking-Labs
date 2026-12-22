@@ -1,0 +1,124 @@
+@page {
+  size: A4;
+  margin: 20mm 19mm 20mm 19mm;
+  @top-right {
+    content: "Ağları Katman Katman Anlamak · CCNA kurs notları";
+    font: 600 7.5pt "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+    color: #2a8c8c; letter-spacing: .04em; text-transform: uppercase;
+  }
+  @bottom-right {
+    content: counter(page);
+    font: 600 9pt "Avenir Next", "Helvetica Neue", Arial, sans-serif; color: #193452;
+  }
+}
+@page :first { @top-right { content: none; } @bottom-right { content: none; } }
+
+:root {
+  --ink: #1d2733; --navy: #193452; --blue: #1f5f99; --teal: #2a8c8c;
+  --line: #c9d5e3; --soft: #eef4fa; --amber: #fff6e5; --amber-line: #e0a63a;
+  --green: #eaf6ef; --green-line: #57a682; --red: #fdeeee; --red-line: #c46c67;
+}
+* { box-sizing: border-box; }
+html { font-size: 10.2pt; }
+body {
+  font-family: "Charter", "Iowan Old Style", Georgia, serif;
+  color: var(--ink); line-height: 1.5; margin: 0;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  hyphens: auto;
+}
+h1, h2, h3, h4, .kicker, .cover-sub, th, .toc, figcaption, .callout-title {
+  font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+}
+h1 {
+  break-before: page; color: var(--navy); font-size: 21pt; line-height: 1.15;
+  margin: 0 0 4mm; padding: 2mm 0 2.5mm; border-bottom: 2px solid var(--navy);
+}
+h1 .header-section-number, h2 .header-section-number { color: var(--teal); }
+h2 { color: var(--blue); font-size: 13.5pt; margin: 7mm 0 2mm; break-after: avoid; }
+h3 { color: var(--navy); font-size: 11pt; margin: 5mm 0 1.5mm; break-after: avoid; }
+p { margin: 0 0 2.4mm; orphans: 3; widows: 3; text-align: justify; }
+ul, ol { margin: 0 0 2.6mm; padding-left: 6mm; }
+li { margin-bottom: .8mm; }
+a { color: var(--blue); text-decoration: none; }
+strong { color: #10263d; }
+code {
+  font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 8.6pt;
+  background: var(--soft); padding: .2mm 1mm; border-radius: 2px; color: #123a5e;
+}
+pre {
+  background: #f4f7fb; border: 1px solid var(--line); border-left: 3px solid var(--blue);
+  padding: 2.5mm 3.5mm; margin: 1mm 0 3.5mm; break-inside: avoid;
+  font-size: 8.4pt; line-height: 1.42; white-space: pre-wrap;
+}
+pre code { background: none; padding: 0; font-size: inherit; color: #1b2b3c; }
+
+table {
+  width: 100%; border-collapse: collapse; margin: 1.5mm 0 4mm; font-size: 8.9pt;
+  break-inside: auto;
+}
+tr { break-inside: avoid; }
+th {
+  background: var(--navy); color: #fff; text-align: left; font-weight: 600;
+  padding: 1.6mm 2.2mm; font-size: 8.4pt;
+}
+td { border: 1px solid var(--line); padding: 1.4mm 2.2mm; vertical-align: top; }
+tbody tr:nth-child(even) td { background: #f6f9fc; }
+
+figure { margin: 2mm 0 4.5mm; text-align: center; break-inside: avoid; }
+figure img, figure svg { max-width: 100%; max-height: 105mm; }
+figcaption { font-size: 8pt; color: #4b5d70; margin-top: 1.2mm; font-style: italic; }
+
+/* Callouts: ::: soru / ::: not / ::: dikkat / ::: lab / ::: ozet */
+div.soru, div.not, div.dikkat, div.lab, div.ozet {
+  padding: 2.5mm 3.5mm; margin: 2mm 0 3.5mm; border-left: 3px solid; break-inside: avoid;
+  border-radius: 0 3px 3px 0;
+}
+div.soru { background: var(--soft); border-color: var(--blue); }
+div.not { background: var(--green); border-color: var(--green-line); }
+div.dikkat { background: var(--amber); border-color: var(--amber-line); }
+div.lab { background: #f3effa; border-color: #8c69ad; }
+div.ozet { background: #f1f5f9; border-color: var(--navy); }
+div.soru > p:last-child, div.not > p:last-child, div.dikkat > p:last-child,
+div.lab > p:last-child, div.ozet > p:last-child, div.ozet ul:last-child { margin-bottom: 0; }
+div.soru::before, div.not::before, div.dikkat::before, div.lab::before, div.ozet::before {
+  display: block; font: 700 7.6pt "Avenir Next", Arial, sans-serif;
+  letter-spacing: .06em; text-transform: uppercase; margin-bottom: 1mm;
+}
+div.soru::before { content: "Sorduğum soru"; color: var(--blue); }
+div.not::before { content: "Akılda tut"; color: #2f7d58; }
+div.dikkat::before { content: "Sık yapılan hata"; color: #a66d06; }
+div.lab::before { content: "İlgili lablar"; color: #6b4a8f; }
+div.ozet::before { content: "Bölüm özeti"; color: var(--navy); }
+
+/* Cover */
+.cover { break-after: page; height: 245mm; display: flex; flex-direction: column; justify-content: center; }
+.kicker { color: var(--teal); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 9pt; margin: 0 0 4mm; }
+.cover-title { break-before: auto; font-size: 36pt; border: none; margin: 0; padding: 0; color: var(--navy); }
+.cover-sub { font-size: 14pt; color: var(--blue); margin: 4mm 0 6mm; padding-top: 4mm; border-top: 2px solid var(--navy); }
+.cover-topics { color: #4b5d70; font-size: 9.5pt; text-align: left; }
+.cover-box { margin: 10mm 0 6mm; padding: 4mm 5mm; background: var(--soft); border-left: 3px solid var(--teal); font-size: 10pt; }
+.cover-meta { color: #63768a; font-size: 8.5pt; text-align: left; }
+
+/* Table of contents */
+.toc { break-before: auto; }
+.toc-title { break-before: auto; }
+.toc ol { list-style: none; padding: 0; margin: 0; }
+.toc li { margin: 0; }
+.toc a { display: flex; align-items: baseline; color: var(--ink); }
+.toc .dots { flex: 1; border-bottom: 1px dotted #9fb1c4; margin: 0 2mm; transform: translateY(-1mm); }
+.toc .p { min-width: 7mm; text-align: right; color: var(--navy); font-weight: 600; }
+.toc-1 { font-weight: 600; font-size: 10pt; margin-top: 2.2mm !important; color: var(--navy); }
+.toc-2 { font-size: 8.8pt; padding-left: 6mm; color: #364656; }
+.toc-2 .t { color: #364656; }
+
+/* Part dividers inside chapters: <h1 class="part"> */
+h1.part { text-align: left; border: none; font-size: 26pt; color: var(--teal); padding-top: 70mm; }
+
+div.cevap {
+  font-size: 8.6pt; color: #3d4c5c; border-top: 1px dashed var(--line);
+  padding-top: 1.5mm; margin-top: 1mm; break-inside: avoid;
+}
+div.cevap::before {
+  content: "Cevaplar"; display: block; font: 700 7.6pt "Avenir Next", Arial, sans-serif;
+  letter-spacing: .06em; text-transform: uppercase; color: #63768a; margin-bottom: .8mm;
+}
