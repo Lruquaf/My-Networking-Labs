@@ -4,7 +4,7 @@ CCNA çalışmalarım sırasında Cisco Packet Tracer ile gerçekleştirdiğim n
 
 Bu repoda ağ cihazlarını tanıma, doğru kablolama, paketlerin katmanlar boyunca taşınması, Ethernet switching, IPv4/IPv6 adresleme, VLAN, STP, EtherChannel, statik yönlendirme, EIGRP, OSPF, HSRP, ACL, NAT, ağ servisleri (NTP, DNS, DHCP, SNMP, Syslog, SSH, FTP/TFTP), QoS, Layer 2 güvenliği, GRE ve kablosuz LAN konularında yaptığım uygulamaları topluyorum. Çalışmalarımda [Jeremy's IT Lab CCNA 200-301](https://courses.jeremysitlab.com/p/ccna) kursunu takip ediyorum.
 
-[Lab dosyaları](labs/) · [Lab kataloğu](#lab-kataloğu) · [İlk lab raporu](docs/labs/day-01-packet-tracer-introduction.md) · [Çalışma notlarım](Kurs%20Notlar%C4%B1%20Part%201.pdf)
+[Lab dosyaları](labs/) · [Lab kataloğu](#lab-kataloğu) · [İlk lab raporu](docs/labs/day-01-packet-tracer-introduction.md) · [Çalışma notlarım](Kurs%20Notlar%C4%B1.pdf)
 
 ## Lablar ve notlar
 
@@ -19,7 +19,8 @@ Repoda **48 Packet Tracer labı** bulunuyor. 48 labın tamamına ait raporlara a
 | `labs/` | Packet Tracer lab dosyaları (`.pkt`) |
 | `docs/labs/` | Her lab için teknik rapor |
 | `docs/assets/` | Raporlardaki topoloji çizimleri |
-| `Kurs Notları Part 1.pdf` | Kavramsal çalışma notlarım |
+| `Kurs Notları.pdf` | Kavramsal çalışma notlarım (derlenmiş PDF) |
+| `notes/` | Notların Markdown kaynakları ve PDF derleme betiği |
 
 ## Lab kataloğu
 
@@ -90,7 +91,13 @@ Mevcut lab dosyaları **Packet Tracer 9.0.1** ile kaydedilmiş. Cisco Packet Tra
 
 ## Çalışma notlarım
 
-[Ağları Katman Katman Anlamak — Kurs Notları Part 1](Kurs%20Notlar%C4%B1%20Part%201.pdf), Ethernet, katmanlama, MAC/IP, ARP, routing, VLAN, STP ve OSPF üzerine çalıştığım kavramları bir araya getiriyor. Lab raporları belirli bir uygulamaya; bu notlar ise konular arasındaki ilişkilere odaklanıyor.
+[Ağları Katman Katman Anlamak — CCNA Kurs Notları](Kurs%20Notlar%C4%B1.pdf), kurs boyunca sorduğum "neden?" sorularını ve lablarımdaki bulguları tek bir kitapta topluyor: fiziksel katmandan Ethernet, IPv4/IPv6, VLAN, STP, routing, OSPF, HSRP, ACL, NAT, ağ servisleri, QoS, Layer 2 güvenliği, VPN/MPLS/GRE, cloud ve kablosuz ağlara kadar 19 bölüm. Her bölüm ilgili lab raporlarına bağlanıyor ve kısa bir "Kendini sına" bölümüyle bitiyor. Lab raporları belirli bir uygulamaya; bu notlar ise konular arasındaki ilişkilere odaklanıyor.
+
+Notların kaynağı [`notes/chapters/`](notes/chapters/) altındaki Markdown dosyaları. PDF'i yeniden üretmek için pandoc, Google Chrome ve poppler (`pdftotext`) gerekiyor:
+
+```bash
+python3 notes/build.py
+```
 
 ## Kaynaklar
 
