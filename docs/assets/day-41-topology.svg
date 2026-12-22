@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="928" height="539" viewBox="0 0 927.6 538.9" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>Day 41 · Syslog: console, VTY, buffer ve sunucu</title>
+<rect x="0" y="0" width="927.6" height="538.9" fill="#f5f8fd"/>
+<text text-anchor="middle" x="463.8" y="40.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="21.00" fill="#193452">Day 41 · Syslog: console, VTY, buffer ve sunucu</text>
+<g class="edge"><title>PC2 ↔ R1</title><path fill="none" stroke="#9aa5b1" stroke-width="1.3" stroke-dasharray="4,4" d="M478.3,97.8 L802.8,287.0"/></g>
+<g class="edge"><title>R1 ↔ SW1</title><path fill="none" stroke="#8c69ad" stroke-width="1.8" d="M802.8,287.0 L458.5,289.2"/></g>
+<g class="edge"><title>SW1 ↔ PC1</title><path fill="none" stroke="#8098b8" stroke-width="1.8" d="M458.5,289.2 L93.3,287.0"/></g>
+<g class="edge"><title>SW1 ↔ SRV1</title><path fill="none" stroke="#8098b8" stroke-width="1.8" d="M458.5,289.2 L225.3,480.6"/></g>
+<g class="edge-label"><rect x="571.8" y="169.7" width="104.0" height="26.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="623.8" y="181.7" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">RS-232 ↔ Console</text><text text-anchor="middle" x="623.8" y="192.7" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">rollover</text></g>
+<g class="edge-label"><rect x="558.4" y="275.3" width="92.0" height="26.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="604.4" y="287.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">G0/0 ↔ G0/1</text><text text-anchor="middle" x="604.4" y="298.3" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">192.168.1.0/24</text></g>
+<g class="edge-label"><rect x="270.4" y="280.7" width="32.0" height="15.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="286.4" y="292.7" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">F0/1</text></g>
+<g class="edge-label"><rect x="320.9" y="368.7" width="50.0" height="26.0" rx="3" fill="#f5f8fd" fill-opacity="0.92"/><text text-anchor="middle" x="345.9" y="380.7" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">F0/2</text><text text-anchor="middle" x="345.9" y="391.7" font-family="DejaVu Sans, Verdana, sans-serif" font-size="10.00" fill="#516782">UDP 514</text></g>
+<g class="node"><title>R1</title><rect x="706.8" y="244.5" width="192.0" height="85.0" rx="6" fill="#2458b6" stroke="#2458b6" stroke-width="1.3"/>
+<text text-anchor="middle" x="802.8" y="265.5" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">R1</text>
+<text text-anchor="middle" x="802.8" y="278.5" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">2911</text>
+<text text-anchor="middle" x="802.8" y="291.5" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">timestamps datetime msec</text>
+<text text-anchor="middle" x="802.8" y="304.5" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">logging 192.168.1.100</text>
+<text text-anchor="middle" x="802.8" y="317.5" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="white">trap debugging</text>
+</g>
+<g class="node"><title>SW1</title><rect x="415.0" y="266.2" width="87.0" height="46.0" rx="6" fill="#e8effb" stroke="#bccce0" stroke-width="1.3"/>
+<text text-anchor="middle" x="458.5" y="287.2" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">SW1</text>
+<text text-anchor="middle" x="458.5" y="300.2" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#214777">2960-24TT</text>
+</g>
+<g class="node"><title>PC1</title><rect x="28.8" y="257.5" width="129.0" height="59.0" rx="6" fill="#e2f1ea" stroke="#57a682" stroke-width="1.3"/>
+<text text-anchor="middle" x="93.3" y="278.5" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#235441">PC1</text>
+<text text-anchor="middle" x="93.3" y="291.5" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#235441">192.168.1.12/24</text>
+<text text-anchor="middle" x="93.3" y="304.5" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#235441">Telnet client</text>
+</g>
+<g class="node"><title>PC2</title><rect x="410.3" y="74.8" width="136.0" height="46.0" rx="6" fill="#e2f1ea" stroke="#57a682" stroke-width="1.3"/>
+<text text-anchor="middle" x="478.3" y="95.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#235441">PC2</text>
+<text text-anchor="middle" x="478.3" y="108.8" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#235441">Console terminal</text>
+</g>
+<g class="node"><title>SRV1</title><rect x="157.3" y="451.1" width="136.0" height="59.0" rx="6" fill="#fbe8e6" stroke="#c46c67" stroke-width="1.3"/>
+<text text-anchor="middle" x="225.3" y="472.1" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#6e2a26">SRV1</text>
+<text text-anchor="middle" x="225.3" y="485.1" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#6e2a26">192.168.1.100/24</text>
+<text text-anchor="middle" x="225.3" y="498.1" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.00" fill="#6e2a26">Syslog server</text>
+</g>
+</svg>
