@@ -2,15 +2,15 @@
 
 CCNA çalışmalarım sırasında Cisco Packet Tracer ile gerçekleştirdiğim networking labları ve lab sonrası tuttuğum teknik notlar.
 
-Bu repoda ağ cihazlarını tanıma, doğru kablolama, paketlerin katmanlar boyunca taşınması, Ethernet switching, IPv4/IPv6 adresleme, VLAN, STP, EtherChannel, statik yönlendirme, EIGRP, OSPF ve HSRP konularında yaptığım uygulamaları topluyorum. Çalışmalarımda [Jeremy's IT Lab CCNA 200-301](https://courses.jeremysitlab.com/p/ccna) kursunu takip ediyorum.
+Bu repoda ağ cihazlarını tanıma, doğru kablolama, paketlerin katmanlar boyunca taşınması, Ethernet switching, IPv4/IPv6 adresleme, VLAN, STP, EtherChannel, statik yönlendirme, EIGRP, OSPF, HSRP, ACL, NAT, ağ servisleri (NTP, DNS, DHCP, SNMP, Syslog, SSH, FTP/TFTP), QoS, Layer 2 güvenliği, GRE ve kablosuz LAN konularında yaptığım uygulamaları topluyorum. Çalışmalarımda [Jeremy's IT Lab CCNA 200-301](https://courses.jeremysitlab.com/p/ccna) kursunu takip ediyorum.
 
-[Lab dosyaları](labs/) · [Lab kataloğu](#lab-kataloğu) · [İlk lab raporu](docs/labs/day-01-packet-tracer-introduction.md) · [Çalışma notlarım](Lab%20Notlar%C4%B1%20Part%201.pdf)
+[Lab dosyaları](labs/) · [Lab kataloğu](#lab-kataloğu) · [İlk lab raporu](docs/labs/day-01-packet-tracer-introduction.md) · [Çalışma notlarım](Kurs%20Notlar%C4%B1%20Part%201.pdf)
 
 ## Lablar ve notlar
 
 Her `.pkt` dosyası bir labın kayıtlı topolojisini ve cihaz ayarlarını içeriyor. İlgili Markdown notlarında labın amacını, gerçek bağlantıları, adresleme ve konfigürasyon ayrıntılarını, karşılaştığım sorunları ve öğrendiklerimi açıklıyorum.
 
-Repoda **26 Packet Tracer labı** bulunuyor. 26 labın tamamına ait raporlara aşağıdaki katalogdan ulaşılabilir. Gün numaraları kurs sırasını koruyor; Day 04'ten sonraki mevcut dosya Day 06. Aynı güne ait farklı çalışmalar ayrı satırlarda listeleniyor.
+Repoda **48 Packet Tracer labı** bulunuyor. 48 labın tamamına ait raporlara aşağıdaki katalogdan ulaşılabilir. Gün numaraları kurs sırasını koruyor; labı olmayan günler (örneğin Day 05, 30, 48 ve 54–57) katalogda yer almıyor. Aynı güne ait farklı çalışmalar ayrı satırlarda listeleniyor.
 
 ## Repo düzeni
 
@@ -19,7 +19,7 @@ Repoda **26 Packet Tracer labı** bulunuyor. 26 labın tamamına ait raporlara a
 | `labs/` | Packet Tracer lab dosyaları (`.pkt`) |
 | `docs/labs/` | Her lab için teknik rapor |
 | `docs/assets/` | Raporlardaki topoloji çizimleri |
-| `Lab Notları Part 1.pdf` | Kavramsal çalışma notlarım |
+| `Kurs Notları Part 1.pdf` | Kavramsal çalışma notlarım |
 
 ## Lab kataloğu
 
@@ -51,6 +51,28 @@ Repoda **26 Packet Tracer labı** bulunuyor. 26 labın tamamına ait raporlara a
 | 28 | [OSPF (Part 3)](labs/Day%2028%20Lab%20-%20OSPF%20%28Part%203%29.pkt) | OSPF sorun giderme, serial bağlantı ve LSDB | [Raporu oku](docs/labs/day-28-ospf-part-3.md) |
 | 29 | [HSRP Configuration](labs/Day%2029%20Lab%20-%20HSRP%20Configuration.pkt) | HSRPv2 ile yedekli default gateway | [Raporu oku](docs/labs/day-29-hsrp-configuration.md) |
 | 31 | [IPv6 Configuration (Part 1)](labs/Day%2031%20Lab%20-%20IPv6%20Configuration%20%28Part%201%29.pkt) | IPv4/IPv6 dual-stack yapılandırması | [Raporu oku](docs/labs/day-31-ipv6-configuration-part-1.md) |
+| 32 | [IPv6 Configuration (Part 2)](labs/Day%2032%20Lab%20-%20IPv6%20Configuration%20%28Part%202%29.pkt) | IPv6 EUI-64, link-local ve statik rotalar | [Raporu oku](docs/labs/day-32-ipv6-configuration-part-2.md) |
+| 33 | [IPv6 Static Routes](labs/Day%2033%20Lab%20-%20IPv6%20Static%20Routes.pkt) | IPv6 statik, default ve floating rotalar | [Raporu oku](docs/labs/day-33-ipv6-static-routes.md) |
+| 34 | [Standard ACLs](labs/Day%2034%20Lab%20-%20Standard%20ACLs.pkt) | Standart numaralı ve isimli ACL'ler | [Raporu oku](docs/labs/day-34-standard-acls.md) |
+| 35 | [Extended ACLs](labs/Day%2035%20Lab%20-%20Extended%20ACLs.pkt) | Extended ACL ile protokol ve port filtreleme | [Raporu oku](docs/labs/day-35-extended-acls.md) |
+| 36 | [CDP & LLDP](labs/Day%2036%20Lab%20-%20CDP%20%26%20LLDP.pkt) | CDP ve LLDP ile komşu keşfi | [Raporu oku](docs/labs/day-36-cdp-lldp.md) |
+| 37 | [NTP](labs/Day%2037%20Lab%20-%20NTP.pkt) | NTP istemci/sunucu ve kimlik doğrulama | [Raporu oku](docs/labs/day-37-ntp.md) |
+| 38 | [DNS](labs/Day%2038%20Lab%20-%20DNS.pkt) | DNS sunucusu, kayıtlar ve router DNS ayarları | [Raporu oku](docs/labs/day-38-dns.md) |
+| 39 | [DHCP](labs/Day%2039%20Lab%20-%20DHCP.pkt) | DHCP sunucusu, relay ve DHCP istemcisi router | [Raporu oku](docs/labs/day-39-dhcp.md) |
+| 40 | [SNMP](labs/Day%2040%20Lab%20-%20SNMP.pkt) | SNMP community ile izleme ve Set işlemi | [Raporu oku](docs/labs/day-40-snmp.md) |
+| 41 | [Syslog](labs/Day%2041%20Lab%20-%20Syslog.pkt) | Syslog seviyeleri, buffer ve uzak sunucu | [Raporu oku](docs/labs/day-41-syslog.md) |
+| 42 | [SSH](labs/Day%2042%20Lab%20-%20SSH.pkt) | SSH, RSA anahtarı ve VTY erişim kısıtlaması | [Raporu oku](docs/labs/day-42-ssh.md) |
+| 43 | [FTP & TFTP](labs/Day%2043%20Lab%20-%20FTP%20%26%20TFTP.pkt) | FTP/TFTP ile IOS imajı yükseltme | [Raporu oku](docs/labs/day-43-ftp-tftp.md) |
+| 44 | [Static NAT](labs/Day%2044%20Lab%20-%20Static%20NAT.pkt) | Static NAT ve NAT tablosu | [Raporu oku](docs/labs/day-44-static-nat.md) |
+| 45 | [Dynamic NAT](labs/Day%2045%20Lab%20-%20Dynamic%20NAT.pkt) | Dynamic NAT havuzu ve PAT | [Raporu oku](docs/labs/day-45-dynamic-nat.md) |
+| 46 | [Voice VLANs](labs/Day%2046%20Lab%20-%20Voice%20VLANs.pkt) | Voice VLAN ve router-on-a-stick | [Raporu oku](docs/labs/day-46-voice-vlans.md) |
+| 47 | [QoS](labs/Day%2047%20Lab%20-%20QoS.pkt) | QoS sınıflandırma, DSCP işaretleme ve kuyruklama | [Raporu oku](docs/labs/day-47-qos.md) |
+| 49 | [Port Security](labs/Day%2049%20Lab%20-%20Port%20Security.pkt) | Port security, violation modları ve sticky MAC | [Raporu oku](docs/labs/day-49-port-security.md) |
+| 50 | [DHCP Snooping](labs/Day%2050%20Lab%20-%20DHCP%20Snooping.pkt) | DHCP snooping, trusted portlar ve option 82 | [Raporu oku](docs/labs/day-50-dhcp-snooping.md) |
+| 51 | [Dynamic ARP Inspection](labs/Day%2051%20Lab%20-%20Dynamic%20ARP%20Inspection.pkt) | Dynamic ARP Inspection | [Raporu oku](docs/labs/day-51-dynamic-arp-inspection.md) |
+| 52 | [STP & HSRP Synchronization](labs/Day%2052%20Lab%20-%20STP%20%26%20HSRP%20Synchronization.pkt) | STP root ve HSRP active senkronizasyonu | [Raporu oku](docs/labs/day-52-stp-hsrp-synchronization.md) |
+| 53 | [GRE Tunnels](labs/Day%2053%20Lab%20-%20GRE%20Tunnels.pkt) | GRE tüneli üzerinden OSPF | [Raporu oku](docs/labs/day-53-gre-tunnels.md) |
+| 58 | [Wireless LANs](labs/Day%2058%20Lab%20-%20Wireless%20LANs.pkt) | WLC, lightweight AP ve WLAN'lar | [Raporu oku](docs/labs/day-58-wireless-lans.md) |
 
 ## Labları açma
 
@@ -68,7 +90,7 @@ Mevcut lab dosyaları **Packet Tracer 9.0.1** ile kaydedilmiş. Cisco Packet Tra
 
 ## Çalışma notlarım
 
-[Ağları Katman Katman Anlamak — Lab Notları Part 1](Lab%20Notlar%C4%B1%20Part%201.pdf), Ethernet, katmanlama, MAC/IP, ARP, routing, VLAN, STP ve OSPF üzerine çalıştığım kavramları bir araya getiriyor. Lab raporları belirli bir uygulamaya; bu notlar ise konular arasındaki ilişkilere odaklanıyor.
+[Ağları Katman Katman Anlamak — Kurs Notları Part 1](Kurs%20Notlar%C4%B1%20Part%201.pdf), Ethernet, katmanlama, MAC/IP, ARP, routing, VLAN, STP ve OSPF üzerine çalıştığım kavramları bir araya getiriyor. Lab raporları belirli bir uygulamaya; bu notlar ise konular arasındaki ilişkilere odaklanıyor.
 
 ## Kaynaklar
 
