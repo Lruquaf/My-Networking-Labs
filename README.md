@@ -10,13 +10,13 @@ Bu repoda ağ cihazlarını tanıma, doğru kablolama, paketlerin katmanlar boyu
 
 Her `.pkt` dosyası bir labın kayıtlı topolojisini ve cihaz ayarlarını içeriyor. İlgili Markdown notlarında labın amacını, gerçek bağlantıları, adresleme ve konfigürasyon ayrıntılarını, karşılaştığım sorunları ve öğrendiklerimi açıklıyorum.
 
-Repoda **48 Packet Tracer labı** bulunuyor. 48 labın tamamına ait raporlara aşağıdaki katalogdan ulaşılabilir. Gün numaraları kurs sırasını koruyor; labı olmayan günler (örneğin Day 05, 30, 48 ve 54–57) katalogda yer almıyor. Aynı güne ait farklı çalışmalar ayrı satırlarda listeleniyor.
+Repoda **48 Packet Tracer labı** ve kursun bütün yapılandırma konularını birleştiren **CCNA Mega Lab** bulunuyor. Hepsinin raporlarına aşağıdaki katalogdan ulaşılabilir. Gün numaraları kurs sırasını koruyor; labı olmayan günler (örneğin Day 05, 30, 48 ve 54–57) katalogda yer almıyor. Aynı güne ait farklı çalışmalar ayrı satırlarda listeleniyor.
 
 ## Repo düzeni
 
 | Konum | İçerik |
 | --- | --- |
-| `labs/` | Packet Tracer lab dosyaları (`.pkt`) |
+| `labs/` | Packet Tracer lab dosyaları (`.pkt`; Mega Lab bir Activity dosyası, `.pka`) |
 | `docs/labs/` | Her lab için teknik rapor |
 | `docs/assets/` | Raporlardaki topoloji çizimleri |
 | `Kurs Notları.pdf` | Kavramsal çalışma notlarım (derlenmiş PDF) |
@@ -74,6 +74,7 @@ Repoda **48 Packet Tracer labı** bulunuyor. 48 labın tamamına ait raporlara a
 | 52 | [STP & HSRP Synchronization](labs/Day%2052%20Lab%20-%20STP%20%26%20HSRP%20Synchronization.pkt) | STP root ve HSRP active senkronizasyonu | [Raporu oku](docs/labs/day-52-stp-hsrp-synchronization.md) |
 | 53 | [GRE Tunnels](labs/Day%2053%20Lab%20-%20GRE%20Tunnels.pkt) | GRE tüneli üzerinden OSPF | [Raporu oku](docs/labs/day-53-gre-tunnels.md) |
 | 58 | [Wireless LANs](labs/Day%2058%20Lab%20-%20Wireless%20LANs.pkt) | WLC, lightweight AP ve WLAN'lar | [Raporu oku](docs/labs/day-58-wireless-lans.md) |
+| Mega | [CCNA Mega Lab](labs/CCNA%20Mega%20Lab%20%28Jeremy%27s%20IT%20Lab%29.pka) | İki ofisli kurumsal ağ: bütün CCNA yapılandırma konuları bir arada | [Raporu oku](docs/labs/ccna-mega-lab.md) |
 
 ## Labları açma
 

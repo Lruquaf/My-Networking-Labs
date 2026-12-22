@@ -119,4 +119,4 @@ WLC1'de Internal ve Guest için VLAN 100 ve 200'e bağlı dinamik arayüzler olu
 - [RFC 5415 — Control And Provisioning of Wireless Access Points (CAPWAP)](https://www.rfc-editor.org/rfc/rfc5415.html)
 - [Cisco — Wireless LAN Controller Configuration Guide](https://www.cisco.com/c/en/us/support/wireless/3500-series-wireless-controllers/products-installation-and-configuration-guides-list.html)
 
-[Önceki lab](day-53-gre-tunnels.md) · [Lab kataloğu](../../README.md)
+[Önceki lab](day-53-gre-tunnels.md) · [Lab kataloğu](../../README.md) · [Sonraki: CCNA Mega Lab](ccna-mega-lab.md)
